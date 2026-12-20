@@ -26,6 +26,7 @@ I'm a developer who likes understanding things **all the way down**: I've writte
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| 🏆 [**ClawBot**](https://github.com/TTG-Phyros/hackathon-code4sud-2026) | **Winner of the Code4Sud × Oreus AI hackathon** (Marseille, December 2026, team project). An AI agent that drives an SO-101 robotic arm from a single sentence in French: it observes, plans, acts, checks its own work and asks when in doubt. 180/180 successful runs in simulation, 395 automated tests | Python · FastAPI · OpenCV · React · Docker |
 | 🦀 [**Rust Chessbot**](https://github.com/TTG-Phyros/Rust-Chessbot) | Chess engine that learns by playing itself: bitboards, PVS alpha-beta, incremental **NNUE** evaluation (AVX2), UCI-compatible. GPU self-play training with automatic CPU fallback, plus a web UI to play, analyse and drive training | Rust · burn · React · Docker |
 | 📐 [**Snap2CAD**](https://github.com/TTG-Phyros/Snap2CAD) | Photograph a real-world part, get a dimensionally accurate, editable CAD model: feed-forward multi-view reconstruction + primitive fitting, exported as parametric B-rep/STEP | Python · Computer vision · CAD |
 | 🎬 [**ShareFin**](https://github.com/TTG-Phyros/ShareFin) | Jellyfin plugin to share a movie, series, season or episode through a password-protected, revocable link. No account needed for the recipient: the plugin serves its own page, player and media endpoints | C# · .NET 10 · JavaScript |
